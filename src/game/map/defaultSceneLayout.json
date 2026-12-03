@@ -1,0 +1,4746 @@
+{
+  "version": 2,
+  "objects": [
+    {
+      "id": "player_spawn",
+      "kind": "spawn",
+      "type": "player_spawn",
+      "label": "Спавн игрока",
+      "x": 7.5,
+      "y": 0,
+      "z": 7.5,
+      "yaw": -1.571,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": false,
+        "autoSync": false,
+        "halfW": 0.35,
+        "halfD": 0.35,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.8,
+        "sizeY": 1.8,
+        "sizeZ": 0.8,
+        "offsetX": 0,
+        "offsetY": 0.9,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "doctor_spawn",
+      "kind": "spawn",
+      "type": "doctor_spawn",
+      "label": "Спавн Врача (Морозов)",
+      "x": 79.5,
+      "y": 0,
+      "z": 25.5,
+      "yaw": -1.571,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": false,
+        "autoSync": false,
+        "halfW": 0.4,
+        "halfD": 0.4,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.9,
+        "sizeY": 2.1,
+        "sizeZ": 0.9,
+        "offsetX": 0,
+        "offsetY": 1.05,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "patrol_1",
+      "kind": "patrol",
+      "type": "patrol_point",
+      "label": "Точка патруля #1",
+      "x": 79.5,
+      "y": 0,
+      "z": 22.5,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": false,
+        "autoSync": false,
+        "halfW": 0.3,
+        "halfD": 0.3,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.75,
+        "sizeY": 1.5,
+        "sizeZ": 0.75,
+        "offsetX": 0,
+        "offsetY": 0.75,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "patrol_2",
+      "kind": "patrol",
+      "type": "patrol_point",
+      "label": "Точка патруля #2",
+      "x": 55.5,
+      "y": 0,
+      "z": 22.5,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": false,
+        "autoSync": false,
+        "halfW": 0.3,
+        "halfD": 0.3,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.75,
+        "sizeY": 1.5,
+        "sizeZ": 0.75,
+        "offsetX": 0,
+        "offsetY": 0.75,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "patrol_3",
+      "kind": "patrol",
+      "type": "patrol_point",
+      "label": "Точка патруля #3",
+      "x": 31.5,
+      "y": 0,
+      "z": 22.5,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": false,
+        "autoSync": false,
+        "halfW": 0.3,
+        "halfD": 0.3,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.75,
+        "sizeY": 1.5,
+        "sizeZ": 0.75,
+        "offsetX": 0,
+        "offsetY": 0.75,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "patrol_4",
+      "kind": "patrol",
+      "type": "patrol_point",
+      "label": "Точка патруля #4",
+      "x": 10.5,
+      "y": 0,
+      "z": 22.5,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": false,
+        "autoSync": false,
+        "halfW": 0.3,
+        "halfD": 0.3,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.75,
+        "sizeY": 1.5,
+        "sizeZ": 0.75,
+        "offsetX": 0,
+        "offsetY": 0.75,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "patrol_5",
+      "kind": "patrol",
+      "type": "patrol_point",
+      "label": "Точка патруля #5",
+      "x": 40.5,
+      "y": 0,
+      "z": 34.5,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": false,
+        "autoSync": false,
+        "halfW": 0.3,
+        "halfD": 0.3,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.75,
+        "sizeY": 1.5,
+        "sizeZ": 0.75,
+        "offsetX": 0,
+        "offsetY": 0.75,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "patrol_6",
+      "kind": "patrol",
+      "type": "patrol_point",
+      "label": "Точка патруля #6",
+      "x": 49.5,
+      "y": 0,
+      "z": 45,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": false,
+        "autoSync": false,
+        "halfW": 0.3,
+        "halfD": 0.3,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.75,
+        "sizeY": 1.5,
+        "sizeZ": 0.75,
+        "offsetX": 0,
+        "offsetY": 0.75,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "patrol_7",
+      "kind": "patrol",
+      "type": "patrol_point",
+      "label": "Точка патруля #7",
+      "x": 18,
+      "y": 0,
+      "z": 45,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": false,
+        "autoSync": false,
+        "halfW": 0.3,
+        "halfD": 0.3,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.75,
+        "sizeY": 1.5,
+        "sizeZ": 0.75,
+        "offsetX": 0,
+        "offsetY": 0.75,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "patrol_8",
+      "kind": "patrol",
+      "type": "patrol_point",
+      "label": "Точка патруля #8",
+      "x": 79.5,
+      "y": 0,
+      "z": 34.5,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": false,
+        "autoSync": false,
+        "halfW": 0.3,
+        "halfD": 0.3,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.75,
+        "sizeY": 1.5,
+        "sizeZ": 0.75,
+        "offsetX": 0,
+        "offsetY": 0.75,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "patrol_9",
+      "kind": "patrol",
+      "type": "patrol_point",
+      "label": "Точка патруля #9",
+      "x": 76.5,
+      "y": 0,
+      "z": 45,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": false,
+        "autoSync": false,
+        "halfW": 0.3,
+        "halfD": 0.3,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.75,
+        "sizeY": 1.5,
+        "sizeZ": 0.75,
+        "offsetX": 0,
+        "offsetY": 0.75,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "patrol_10",
+      "kind": "patrol",
+      "type": "patrol_point",
+      "label": "Точка патруля #10",
+      "x": 91.5,
+      "y": 0,
+      "z": 10.5,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": false,
+        "autoSync": false,
+        "halfW": 0.3,
+        "halfD": 0.3,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.75,
+        "sizeY": 1.5,
+        "sizeZ": 0.75,
+        "offsetX": 0,
+        "offsetY": 0.75,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "patrol_11",
+      "kind": "patrol",
+      "type": "patrol_point",
+      "label": "Точка патруля #11",
+      "x": 51,
+      "y": 0,
+      "z": 10.5,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": false,
+        "autoSync": false,
+        "halfW": 0.3,
+        "halfD": 0.3,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.75,
+        "sizeY": 1.5,
+        "sizeZ": 0.75,
+        "offsetX": 0,
+        "offsetY": 0.75,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "patrol_12",
+      "kind": "patrol",
+      "type": "patrol_point",
+      "label": "Точка патруля #12",
+      "x": 28.5,
+      "y": 0,
+      "z": 10.5,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": false,
+        "autoSync": false,
+        "halfW": 0.3,
+        "halfD": 0.3,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.75,
+        "sizeY": 1.5,
+        "sizeZ": 0.75,
+        "offsetX": 0,
+        "offsetY": 0.75,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "patrol_13",
+      "kind": "patrol",
+      "type": "patrol_point",
+      "label": "Точка патруля #13",
+      "x": 13.5,
+      "y": 0,
+      "z": 34.5,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": false,
+        "autoSync": false,
+        "halfW": 0.3,
+        "halfD": 0.3,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.75,
+        "sizeY": 1.5,
+        "sizeZ": 0.75,
+        "offsetX": 0,
+        "offsetY": 0.75,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "patrol_14",
+      "kind": "patrol",
+      "type": "patrol_point",
+      "label": "Точка патруля #14",
+      "x": 55.5,
+      "y": 0,
+      "z": 34.5,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": false,
+        "autoSync": false,
+        "halfW": 0.3,
+        "halfD": 0.3,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.75,
+        "sizeY": 1.5,
+        "sizeZ": 0.75,
+        "offsetX": 0,
+        "offsetY": 0.75,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "door_3_6",
+      "kind": "interactable",
+      "type": "door",
+      "label": "Больничная дверь",
+      "x": 10.5,
+      "y": 0,
+      "z": 19.5,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "isOpen": false,
+        "isLocked": false
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.72,
+        "halfD": 0.12,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 1.44,
+        "sizeY": 2.34,
+        "sizeZ": 0.36,
+        "offsetX": 0,
+        "offsetY": 1.18,
+        "offsetZ": 0
+      },
+      "anchors": {
+        "hingeOffset": {
+          "x": -0.7,
+          "y": 1.18,
+          "z": 0
+        },
+        "hingeWorld": {
+          "x": 9.8,
+          "y": 1.18,
+          "z": 19.5
+        }
+      }
+    },
+    {
+      "id": "door_9_6",
+      "kind": "interactable",
+      "type": "door",
+      "label": "Больничная дверь",
+      "x": 28.5,
+      "y": 0,
+      "z": 19.5,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "isOpen": false,
+        "isLocked": false
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.72,
+        "halfD": 0.12,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 1.44,
+        "sizeY": 2.34,
+        "sizeZ": 0.36,
+        "offsetX": 0,
+        "offsetY": 1.18,
+        "offsetZ": 0
+      },
+      "anchors": {
+        "hingeOffset": {
+          "x": -0.7,
+          "y": 1.18,
+          "z": 0
+        },
+        "hingeWorld": {
+          "x": 27.8,
+          "y": 1.18,
+          "z": 19.5
+        }
+      }
+    },
+    {
+      "id": "door_16_6",
+      "kind": "interactable",
+      "type": "door",
+      "label": "Больничная дверь",
+      "x": 49.5,
+      "y": 0,
+      "z": 19.5,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "isOpen": false,
+        "isLocked": false
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.72,
+        "halfD": 0.12,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 1.44,
+        "sizeY": 2.34,
+        "sizeZ": 0.36,
+        "offsetX": 0,
+        "offsetY": 1.18,
+        "offsetZ": 0
+      },
+      "anchors": {
+        "hingeOffset": {
+          "x": -0.7,
+          "y": 1.18,
+          "z": 0
+        },
+        "hingeWorld": {
+          "x": 48.8,
+          "y": 1.18,
+          "z": 19.5
+        }
+      }
+    },
+    {
+      "id": "door_23_6",
+      "kind": "interactable",
+      "type": "door",
+      "label": "Больничная дверь",
+      "x": 70.5,
+      "y": 0,
+      "z": 19.5,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "isOpen": false,
+        "isLocked": false
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.72,
+        "halfD": 0.12,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 1.44,
+        "sizeY": 2.34,
+        "sizeZ": 0.36,
+        "offsetX": 0,
+        "offsetY": 1.18,
+        "offsetZ": 0
+      },
+      "anchors": {
+        "hingeOffset": {
+          "x": -0.7,
+          "y": 1.18,
+          "z": 0
+        },
+        "hingeWorld": {
+          "x": 69.8,
+          "y": 1.18,
+          "z": 19.5
+        }
+      }
+    },
+    {
+      "id": "door_30_6",
+      "kind": "interactable",
+      "type": "door",
+      "label": "Больничная дверь",
+      "x": 91.5,
+      "y": 0,
+      "z": 19.5,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "isOpen": false,
+        "isLocked": false
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.72,
+        "halfD": 0.12,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 1.44,
+        "sizeY": 2.34,
+        "sizeZ": 0.36,
+        "offsetX": 0,
+        "offsetY": 1.18,
+        "offsetZ": 0
+      },
+      "anchors": {
+        "hingeOffset": {
+          "x": -0.7,
+          "y": 1.18,
+          "z": 0
+        },
+        "hingeWorld": {
+          "x": 90.8,
+          "y": 1.18,
+          "z": 19.5
+        }
+      }
+    },
+    {
+      "id": "door_3_9",
+      "kind": "interactable",
+      "type": "door",
+      "label": "Больничная дверь",
+      "x": 10.5,
+      "y": 0,
+      "z": 28.5,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "isOpen": false,
+        "isLocked": false
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.72,
+        "halfD": 0.12,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 1.44,
+        "sizeY": 2.34,
+        "sizeZ": 0.36,
+        "offsetX": 0,
+        "offsetY": 1.18,
+        "offsetZ": 0
+      },
+      "anchors": {
+        "hingeOffset": {
+          "x": -0.7,
+          "y": 1.18,
+          "z": 0
+        },
+        "hingeWorld": {
+          "x": 9.8,
+          "y": 1.18,
+          "z": 28.5
+        }
+      }
+    },
+    {
+      "id": "door_10_9",
+      "kind": "interactable",
+      "type": "door",
+      "label": "Больничная дверь",
+      "x": 31.5,
+      "y": 0,
+      "z": 28.5,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "isOpen": false,
+        "isLocked": false
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.72,
+        "halfD": 0.12,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 1.44,
+        "sizeY": 2.34,
+        "sizeZ": 0.36,
+        "offsetX": 0,
+        "offsetY": 1.18,
+        "offsetZ": 0
+      },
+      "anchors": {
+        "hingeOffset": {
+          "x": -0.7,
+          "y": 1.18,
+          "z": 0
+        },
+        "hingeWorld": {
+          "x": 30.8,
+          "y": 1.18,
+          "z": 28.5
+        }
+      }
+    },
+    {
+      "id": "door_18_9",
+      "kind": "interactable",
+      "type": "door",
+      "label": "Больничная дверь",
+      "x": 55.5,
+      "y": 0,
+      "z": 28.5,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "isOpen": false,
+        "isLocked": false
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.72,
+        "halfD": 0.12,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 1.44,
+        "sizeY": 2.34,
+        "sizeZ": 0.36,
+        "offsetX": 0,
+        "offsetY": 1.18,
+        "offsetZ": 0
+      },
+      "anchors": {
+        "hingeOffset": {
+          "x": -0.7,
+          "y": 1.18,
+          "z": 0
+        },
+        "hingeWorld": {
+          "x": 54.8,
+          "y": 1.18,
+          "z": 28.5
+        }
+      }
+    },
+    {
+      "id": "door_24_9",
+      "kind": "interactable",
+      "type": "door",
+      "label": "Больничная дверь",
+      "x": 73.5,
+      "y": 0,
+      "z": 28.5,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "isOpen": false,
+        "isLocked": false
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.72,
+        "halfD": 0.12,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 1.44,
+        "sizeY": 2.34,
+        "sizeZ": 0.36,
+        "offsetX": 0,
+        "offsetY": 1.18,
+        "offsetZ": 0
+      },
+      "anchors": {
+        "hingeOffset": {
+          "x": -0.7,
+          "y": 1.18,
+          "z": 0
+        },
+        "hingeWorld": {
+          "x": 72.8,
+          "y": 1.18,
+          "z": 28.5
+        }
+      }
+    },
+    {
+      "id": "door_5_13",
+      "kind": "interactable",
+      "type": "door",
+      "label": "Больничная дверь",
+      "x": 16.5,
+      "y": 0,
+      "z": 40.5,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "isOpen": false,
+        "isLocked": false
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.72,
+        "halfD": 0.12,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 1.44,
+        "sizeY": 2.34,
+        "sizeZ": 0.36,
+        "offsetX": 0,
+        "offsetY": 1.18,
+        "offsetZ": 0
+      },
+      "anchors": {
+        "hingeOffset": {
+          "x": -0.7,
+          "y": 1.18,
+          "z": 0
+        },
+        "hingeWorld": {
+          "x": 15.8,
+          "y": 1.18,
+          "z": 40.5
+        }
+      }
+    },
+    {
+      "id": "door_18_13",
+      "kind": "interactable",
+      "type": "door",
+      "label": "Больничная дверь",
+      "x": 55.5,
+      "y": 0,
+      "z": 40.5,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "isOpen": false,
+        "isLocked": false
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.72,
+        "halfD": 0.12,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 1.44,
+        "sizeY": 2.34,
+        "sizeZ": 0.36,
+        "offsetX": 0,
+        "offsetY": 1.18,
+        "offsetZ": 0
+      },
+      "anchors": {
+        "hingeOffset": {
+          "x": -0.7,
+          "y": 1.18,
+          "z": 0
+        },
+        "hingeWorld": {
+          "x": 54.8,
+          "y": 1.18,
+          "z": 40.5
+        }
+      }
+    },
+    {
+      "id": "door_11_15",
+      "kind": "interactable",
+      "type": "door",
+      "label": "Больничная дверь",
+      "x": 34.5,
+      "y": 0,
+      "z": 46.5,
+      "yaw": 1.571,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "isOpen": false,
+        "isLocked": false
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.72,
+        "halfD": 0.12,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 1.44,
+        "sizeY": 2.34,
+        "sizeZ": 0.36,
+        "offsetX": 0,
+        "offsetY": 1.18,
+        "offsetZ": 0
+      },
+      "anchors": {
+        "hingeOffset": {
+          "x": -0.7,
+          "y": 1.18,
+          "z": 0
+        },
+        "hingeWorld": {
+          "x": 34.5,
+          "y": 1.18,
+          "z": 47.2
+        }
+      }
+    },
+    {
+      "id": "door_22_15",
+      "kind": "interactable",
+      "type": "door",
+      "label": "Больничная дверь",
+      "x": 67.5,
+      "y": 0,
+      "z": 46.5,
+      "yaw": 1.571,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "isOpen": false,
+        "isLocked": false
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.72,
+        "halfD": 0.12,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 1.44,
+        "sizeY": 2.34,
+        "sizeZ": 0.36,
+        "offsetX": 0,
+        "offsetY": 1.18,
+        "offsetZ": 0
+      },
+      "anchors": {
+        "hingeOffset": {
+          "x": -0.7,
+          "y": 1.18,
+          "z": 0
+        },
+        "hingeWorld": {
+          "x": 67.5,
+          "y": 1.18,
+          "z": 47.2
+        }
+      }
+    },
+    {
+      "id": "door_basement",
+      "kind": "interactable",
+      "type": "basement_door",
+      "label": "Дверь в Подвал (Ключ!)",
+      "x": 82.5,
+      "y": 0,
+      "z": 49.5,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "isOpen": false,
+        "isLocked": true
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.72,
+        "halfD": 0.12,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 1.44,
+        "sizeY": 2.34,
+        "sizeZ": 0.36,
+        "offsetX": 0,
+        "offsetY": 1.18,
+        "offsetZ": 0
+      },
+      "anchors": {
+        "hingeOffset": {
+          "x": -0.7,
+          "y": 1.18,
+          "z": 0
+        },
+        "hingeWorld": {
+          "x": 81.8,
+          "y": 1.18,
+          "z": 49.5
+        }
+      }
+    },
+    {
+      "id": "exit_door",
+      "kind": "interactable",
+      "type": "exit",
+      "label": "Главная дверь корпуса Б",
+      "sublabel": "Под напряжением 380В!",
+      "x": 49.5,
+      "y": 0,
+      "z": 50.76,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "isOpen": false,
+        "isLocked": true,
+        "planksCount": 3
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 1.32,
+        "halfD": 0.24,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 2.6,
+        "sizeY": 2.75,
+        "sizeZ": 0.95,
+        "offsetX": 0,
+        "offsetY": 1.35,
+        "offsetZ": 0
+      },
+      "anchors": {
+        "hingeOffset": {
+          "x": -1.175,
+          "y": 0,
+          "z": 0
+        },
+        "hingeWorld": {
+          "x": 48.325,
+          "y": 0,
+          "z": 50.76
+        },
+        "escapeStartPoint": {
+          "x": 49.5,
+          "y": 0,
+          "z": 48.9
+        },
+        "escapeEndPoint": {
+          "x": 49.5,
+          "y": 0,
+          "z": 56.7
+        }
+      }
+    },
+    {
+      "id": "bed_iso_wake",
+      "kind": "furniture",
+      "type": "bed",
+      "label": "Койка пациента №407",
+      "x": 4.8,
+      "y": 0,
+      "z": 7.5,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "bedStyle": "standard"
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.98,
+        "halfD": 0.56,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 1.96,
+        "sizeY": 1.75,
+        "sizeZ": 1.12,
+        "offsetX": 0,
+        "offsetY": 0.85,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "bed_iso_2",
+      "kind": "furniture",
+      "type": "bed",
+      "label": "Койка с ремнями",
+      "x": 15,
+      "y": 0,
+      "z": 10.5,
+      "yaw": 3.142,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "bedStyle": "restraint"
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 1,
+        "halfD": 0.56,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 2,
+        "sizeY": 1.25,
+        "sizeZ": 1.12,
+        "offsetX": 0,
+        "offsetY": 0.62,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "cab_iso_1",
+      "kind": "interactable",
+      "type": "cabinet",
+      "label": "Настенная аптечка",
+      "sublabel": "Обыскать шкафчик",
+      "x": 10.5,
+      "y": 1.35,
+      "z": 3.25,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "isOpen": false,
+        "lootType": "battery",
+        "cabinetStyle": "wall_med"
+      },
+      "collider": {
+        "enabled": false,
+        "autoSync": true,
+        "halfW": 0.36,
+        "halfD": 0.18,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.78,
+        "sizeY": 0.95,
+        "sizeZ": 0.72,
+        "offsetX": 0,
+        "offsetY": 0.42,
+        "offsetZ": 0.16
+      },
+      "anchors": {
+        "hingeOffset": {
+          "x": -0.29,
+          "y": 0.41,
+          "z": 0.11
+        }
+      }
+    },
+    {
+      "id": "decor_iso_lamp",
+      "kind": "furniture",
+      "type": "decor",
+      "label": "Настольная лампа",
+      "x": 4,
+      "y": 0,
+      "z": 4,
+      "yaw": 0.4,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "decorStyle": "desk_lamp"
+      },
+      "collider": {
+        "enabled": false,
+        "autoSync": true,
+        "halfW": 0.18,
+        "halfD": 0.18,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.48,
+        "sizeY": 0.65,
+        "sizeZ": 0.48,
+        "offsetX": 0,
+        "offsetY": 0.32,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "locker_iso",
+      "kind": "interactable",
+      "type": "locker",
+      "label": "Железный шкаф",
+      "x": 4.2,
+      "y": 0,
+      "z": 16.5,
+      "yaw": 1.571,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.56,
+        "halfD": 0.48,
+        "offsetX": 0,
+        "offsetZ": 0,
+        "exemptWhenHiding": true
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 1.28,
+        "sizeY": 2.25,
+        "sizeZ": 1.28,
+        "offsetX": 0,
+        "offsetY": 1.075,
+        "offsetZ": 0.14
+      },
+      "anchors": {
+        "hingeOffset": {
+          "x": -0.47,
+          "y": 1.075,
+          "z": 0.4
+        },
+        "enterFrontPoint": {
+          "x": 5.12,
+          "y": 0,
+          "z": 16.5
+        },
+        "enterInsidePoint": {
+          "x": 4.12,
+          "y": 1.6,
+          "z": 16.5
+        },
+        "exitPoint": {
+          "x": 5.35,
+          "y": 0,
+          "z": 16.5
+        },
+        "doctorOpenPoint": {
+          "x": 5.38,
+          "y": 0,
+          "z": 16.5
+        }
+      }
+    },
+    {
+      "id": "note_iso",
+      "kind": "interactable",
+      "type": "note",
+      "label": "Записка",
+      "x": 15.5,
+      "y": 0,
+      "z": 5,
+      "yaw": 0.6,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "noteTitle": "Выписка пациента №407",
+        "noteAuthor": "Др. Морозов А.В.",
+        "noteBody": "Очнулись? Двери корпуса обесточены только в Подвале и Электрощитовой. Ищите Отвёртку на Посту охраны, Кусачки в Архиве, Молоток в Операционной и Болторез в Хозблоке. Не светите Врачу в лицо — свет вызывает ярость!"
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.4,
+        "halfD": 0.3,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.8,
+        "sizeY": 1.1,
+        "sizeZ": 0.65,
+        "offsetX": 0,
+        "offsetY": 0.56,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "vent_guard_archive",
+      "kind": "interactable",
+      "type": "vent_grate",
+      "label": "Вентиляционный лаз",
+      "sublabel": "Открутите решётку Отвёрткой и пролезьте в присяде [C]",
+      "x": 40.5,
+      "y": 0,
+      "z": 10.5,
+      "yaw": 1.571,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "isOpen": false
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.74,
+        "halfD": 0.26,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 1.48,
+        "sizeY": 1.35,
+        "sizeZ": 0.9,
+        "offsetX": 0,
+        "offsetY": 0.68,
+        "offsetZ": 0
+      },
+      "anchors": {
+        "hingeOffset": {
+          "x": -0.62,
+          "y": 0.55,
+          "z": 0
+        },
+        "hingeWorld": {
+          "x": 40.5,
+          "y": 0.55,
+          "z": 11.12
+        }
+      }
+    },
+    {
+      "id": "item_weapon",
+      "kind": "interactable",
+      "type": "weapon",
+      "label": "Пожарный топор",
+      "sublabel": "Оглушите Г. Морозова Алексеевича [ЛКМ], чтобы забрать Ключ от подвала",
+      "x": 25.5,
+      "y": 0,
+      "z": 6.5,
+      "yaw": 0.4,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.38,
+        "halfD": 0.38,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.88,
+        "sizeY": 1.38,
+        "sizeZ": 0.88,
+        "offsetX": 0,
+        "offsetY": 0.73,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "item_hospital_map",
+      "kind": "interactable",
+      "type": "hospital_map",
+      "label": "Карта корпуса Б (План)",
+      "sublabel": "Навигатор по всем комнатам и подвалу — забрать в инвентарь",
+      "x": 28.5,
+      "y": 1.62,
+      "z": 3.15,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": false,
+        "autoSync": true,
+        "halfW": 0.52,
+        "halfD": 0.16,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 1.25,
+        "sizeY": 1.15,
+        "sizeZ": 0.8,
+        "offsetX": 0,
+        "offsetY": 0,
+        "offsetZ": 0.25
+      },
+      "anchors": {}
+    },
+    {
+      "id": "item_screwdriver",
+      "kind": "interactable",
+      "type": "screwdriver",
+      "label": "Крестовая отвёртка",
+      "sublabel": "Откручивает вентиляционные решётки и крышку щитка",
+      "x": 36.2,
+      "y": 0,
+      "z": 5.5,
+      "yaw": -0.4,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.34,
+        "halfD": 0.34,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.82,
+        "sizeY": 1.22,
+        "sizeZ": 0.82,
+        "offsetX": 0,
+        "offsetY": 0.66,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "cab_guard_gen",
+      "kind": "interactable",
+      "type": "cabinet",
+      "label": "Высокий предметный шкаф",
+      "sublabel": "Обыскать шкафчик",
+      "x": 22,
+      "y": 0,
+      "z": 10.5,
+      "yaw": 1.571,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "isOpen": false,
+        "lootType": "gen_battery",
+        "cabinetStyle": "tall"
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.54,
+        "halfD": 0.34,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 1.08,
+        "sizeY": 2.1,
+        "sizeZ": 0.94,
+        "offsetX": 0,
+        "offsetY": 1.05,
+        "offsetZ": 0.14
+      },
+      "anchors": {
+        "hingeOffset": {
+          "x": -0.46,
+          "y": 1.025,
+          "z": 0.25
+        }
+      }
+    },
+    {
+      "id": "cab_guard_2",
+      "kind": "interactable",
+      "type": "cabinet",
+      "label": "Выдвижная тумбочка",
+      "sublabel": "Обыскать шкафчик",
+      "x": 34.5,
+      "y": 0,
+      "z": 16.2,
+      "yaw": 3.142,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "isOpen": false,
+        "lootType": "battery",
+        "cabinetStyle": "drawer"
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.42,
+        "halfD": 0.34,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.84,
+        "sizeY": 1.3,
+        "sizeZ": 0.92,
+        "offsetX": 0,
+        "offsetY": 0.65,
+        "offsetZ": 0.14
+      },
+      "anchors": {
+        "hingeOffset": {
+          "x": -0.35,
+          "y": 0.46,
+          "z": 0.27
+        }
+      }
+    },
+    {
+      "id": "decor_guard_chair",
+      "kind": "furniture",
+      "type": "decor",
+      "label": "Больничный стул",
+      "x": 28.5,
+      "y": 0,
+      "z": 6.2,
+      "yaw": 0.2,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "decorStyle": "chair"
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.28,
+        "halfD": 0.28,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.62,
+        "sizeY": 0.98,
+        "sizeZ": 0.62,
+        "offsetX": 0,
+        "offsetY": 0.49,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "locker_guard",
+      "kind": "interactable",
+      "type": "locker",
+      "label": "Железный шкаф",
+      "x": 22,
+      "y": 0,
+      "z": 15.5,
+      "yaw": 1.571,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.56,
+        "halfD": 0.48,
+        "offsetX": 0,
+        "offsetZ": 0,
+        "exemptWhenHiding": true
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 1.28,
+        "sizeY": 2.25,
+        "sizeZ": 1.28,
+        "offsetX": 0,
+        "offsetY": 1.075,
+        "offsetZ": 0.14
+      },
+      "anchors": {
+        "hingeOffset": {
+          "x": -0.47,
+          "y": 1.075,
+          "z": 0.4
+        },
+        "enterFrontPoint": {
+          "x": 22.92,
+          "y": 0,
+          "z": 15.5
+        },
+        "enterInsidePoint": {
+          "x": 21.92,
+          "y": 1.6,
+          "z": 15.5
+        },
+        "exitPoint": {
+          "x": 23.15,
+          "y": 0,
+          "z": 15.5
+        },
+        "doctorOpenPoint": {
+          "x": 23.18,
+          "y": 0,
+          "z": 15.5
+        }
+      }
+    },
+    {
+      "id": "item_wire_cutters",
+      "kind": "interactable",
+      "type": "wire_cutters",
+      "label": "Диэлектрические кусачки",
+      "sublabel": "Перерезают кабель 380В в электрощитке",
+      "x": 56.5,
+      "y": 0,
+      "z": 6.2,
+      "yaw": 0.5,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.36,
+        "halfD": 0.36,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.84,
+        "sizeY": 1.25,
+        "sizeZ": 0.84,
+        "offsetX": 0,
+        "offsetY": 0.68,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "cab_archive_1",
+      "kind": "interactable",
+      "type": "cabinet",
+      "label": "Двустворчатый шкаф",
+      "sublabel": "Обыскать шкафчик",
+      "x": 43.2,
+      "y": 0,
+      "z": 5.5,
+      "yaw": 1.571,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "isOpen": false,
+        "lootType": "blue_potion",
+        "cabinetStyle": "double_door"
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.66,
+        "halfD": 0.34,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 1.32,
+        "sizeY": 1.96,
+        "sizeZ": 0.98,
+        "offsetX": 0,
+        "offsetY": 0.98,
+        "offsetZ": 0.16
+      },
+      "anchors": {
+        "hingeOffset": {
+          "x": -0.55,
+          "y": 0.95,
+          "z": 0.27
+        }
+      }
+    },
+    {
+      "id": "cab_archive_2",
+      "kind": "interactable",
+      "type": "cabinet",
+      "label": "Деревянный комод",
+      "sublabel": "Обыскать шкафчик",
+      "x": 50.5,
+      "y": 0,
+      "z": 3.55,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "isOpen": false,
+        "lootType": "battery",
+        "cabinetStyle": "chest_drawer"
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.54,
+        "halfD": 0.35,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 1.08,
+        "sizeY": 1.32,
+        "sizeZ": 0.96,
+        "offsetX": 0,
+        "offsetY": 0.66,
+        "offsetZ": 0.16
+      },
+      "anchors": {
+        "hingeOffset": {
+          "x": -0.35,
+          "y": 0.46,
+          "z": 0.27
+        }
+      }
+    },
+    {
+      "id": "decor_archive_boxes_1",
+      "kind": "furniture",
+      "type": "decor",
+      "label": "Архивные коробки",
+      "x": 57.5,
+      "y": 0,
+      "z": 14.5,
+      "yaw": -0.3,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "decorStyle": "clutter_boxes"
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.44,
+        "halfD": 0.36,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.92,
+        "sizeY": 0.92,
+        "sizeZ": 0.78,
+        "offsetX": 0,
+        "offsetY": 0.46,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "decor_archive_boxes_2",
+      "kind": "furniture",
+      "type": "decor",
+      "label": "Архивные коробки",
+      "x": 44,
+      "y": 0,
+      "z": 15.5,
+      "yaw": 0.4,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "decorStyle": "clutter_boxes"
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.44,
+        "halfD": 0.36,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.92,
+        "sizeY": 0.92,
+        "sizeZ": 0.78,
+        "offsetX": 0,
+        "offsetY": 0.46,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "locker_archive",
+      "kind": "interactable",
+      "type": "locker",
+      "label": "Железный шкаф",
+      "x": 43.2,
+      "y": 0,
+      "z": 12,
+      "yaw": 1.571,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.56,
+        "halfD": 0.48,
+        "offsetX": 0,
+        "offsetZ": 0,
+        "exemptWhenHiding": true
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 1.28,
+        "sizeY": 2.25,
+        "sizeZ": 1.28,
+        "offsetX": 0,
+        "offsetY": 1.075,
+        "offsetZ": 0.14
+      },
+      "anchors": {
+        "hingeOffset": {
+          "x": -0.47,
+          "y": 1.075,
+          "z": 0.4
+        },
+        "enterFrontPoint": {
+          "x": 44.12,
+          "y": 0,
+          "z": 12
+        },
+        "enterInsidePoint": {
+          "x": 43.12,
+          "y": 1.6,
+          "z": 12
+        },
+        "exitPoint": {
+          "x": 44.35,
+          "y": 0,
+          "z": 12
+        },
+        "doctorOpenPoint": {
+          "x": 44.38,
+          "y": 0,
+          "z": 12
+        }
+      }
+    },
+    {
+      "id": "note_archive",
+      "kind": "interactable",
+      "type": "note",
+      "label": "Записка",
+      "x": 52.5,
+      "y": 0,
+      "z": 10.5,
+      "yaw": -0.8,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "noteTitle": "Схема аварийного контура 380В",
+        "noteAuthor": "Электрик Семёнов",
+        "noteBody": "После ремонта Главная дверь питается по двум цепям! Кнопка А на генераторе в Подвале отключает лишь основной фидер. Резервное реле 380В спрятано в Электрощитовой: открутите крышку Отвёрткой и перережьте оранжевый кабель Кусачками."
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.4,
+        "halfD": 0.3,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.8,
+        "sizeY": 1.1,
+        "sizeZ": 0.65,
+        "offsetX": 0,
+        "offsetY": 0.56,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "electrical_panel_main",
+      "kind": "interactable",
+      "type": "electrical_panel",
+      "label": "Электрощиток (380В)",
+      "sublabel": "Открутите кожух Отвёрткой, затем перекусите кабель Кусачками",
+      "x": 70.5,
+      "y": 0,
+      "z": 3.22,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "isOpen": false,
+        "isLocked": true
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.44,
+        "halfD": 0.2,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.96,
+        "sizeY": 1.32,
+        "sizeZ": 0.75,
+        "offsetX": 0,
+        "offsetY": 1.38,
+        "offsetZ": 0.12
+      },
+      "anchors": {
+        "hingeOffset": {
+          "x": -0.34,
+          "y": 1.38,
+          "z": 0.11
+        }
+      }
+    },
+    {
+      "id": "table_switchgear",
+      "kind": "furniture",
+      "type": "table",
+      "label": "Металлический стол",
+      "x": 78.2,
+      "y": 0,
+      "z": 10.5,
+      "yaw": 1.571,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.72,
+        "halfD": 0.45,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 1.44,
+        "sizeY": 0.85,
+        "sizeZ": 0.9,
+        "offsetX": 0,
+        "offsetY": 0.425,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "crate_switchgear",
+      "kind": "furniture",
+      "type": "crate",
+      "label": "Медицинский ящик",
+      "x": 64.8,
+      "y": 0,
+      "z": 15.5,
+      "yaw": 0.1,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.48,
+        "halfD": 0.48,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.96,
+        "sizeY": 0.96,
+        "sizeZ": 0.96,
+        "offsetX": 0,
+        "offsetY": 0.48,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "cab_switchgear_1",
+      "kind": "interactable",
+      "type": "cabinet",
+      "label": "Тумба-стойка",
+      "sublabel": "Обыскать шкафчик",
+      "x": 78.5,
+      "y": 0,
+      "z": 5.2,
+      "yaw": -1.571,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "isOpen": false,
+        "lootType": "battery",
+        "cabinetStyle": "pedestal"
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.32,
+        "halfD": 0.32,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.76,
+        "sizeY": 1.24,
+        "sizeZ": 0.84,
+        "offsetX": 0,
+        "offsetY": 0.62,
+        "offsetZ": 0.14
+      },
+      "anchors": {
+        "hingeOffset": {
+          "x": -0.23,
+          "y": 0.75,
+          "z": 0.24
+        }
+      }
+    },
+    {
+      "id": "locker_switchgear",
+      "kind": "interactable",
+      "type": "locker",
+      "label": "Железный шкаф",
+      "x": 64.2,
+      "y": 0,
+      "z": 5.5,
+      "yaw": 1.571,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.56,
+        "halfD": 0.48,
+        "offsetX": 0,
+        "offsetZ": 0,
+        "exemptWhenHiding": true
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 1.28,
+        "sizeY": 2.25,
+        "sizeZ": 1.28,
+        "offsetX": 0,
+        "offsetY": 1.075,
+        "offsetZ": 0.14
+      },
+      "anchors": {
+        "hingeOffset": {
+          "x": -0.47,
+          "y": 1.075,
+          "z": 0.4
+        },
+        "enterFrontPoint": {
+          "x": 65.12,
+          "y": 0,
+          "z": 5.5
+        },
+        "enterInsidePoint": {
+          "x": 64.12,
+          "y": 1.6,
+          "z": 5.5
+        },
+        "exitPoint": {
+          "x": 65.35,
+          "y": 0,
+          "z": 5.5
+        },
+        "doctorOpenPoint": {
+          "x": 65.38,
+          "y": 0,
+          "z": 5.5
+        }
+      }
+    },
+    {
+      "id": "item_flash_upgrade",
+      "kind": "interactable",
+      "type": "upgrade",
+      "label": "Модуль оптики МК-II",
+      "sublabel": "Установить на фонарик [ПКМ / E]",
+      "x": 91.5,
+      "y": 0,
+      "z": 5.5,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.38,
+        "halfD": 0.38,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.82,
+        "sizeY": 1.3,
+        "sizeZ": 0.82,
+        "offsetX": 0,
+        "offsetY": 0.69,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "eye_lab",
+      "kind": "interactable",
+      "type": "eye",
+      "label": "Препарат «Глаз»",
+      "x": 98.7,
+      "y": 1.55,
+      "z": 8.5,
+      "yaw": -1.571,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": false,
+        "autoSync": true,
+        "halfW": 0.25,
+        "halfD": 0.2,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.75,
+        "sizeY": 0.75,
+        "sizeZ": 0.55,
+        "offsetX": 0,
+        "offsetY": 0,
+        "offsetZ": 0.15
+      },
+      "anchors": {}
+    },
+    {
+      "id": "potion_blue_lab",
+      "kind": "interactable",
+      "type": "blue_potion",
+      "label": "Синее зелье (колба)",
+      "sublabel": "Выпить сразу · С Чёрным за 7с: Ускорение (одно — дезориентация)",
+      "x": 86.2,
+      "y": 0,
+      "z": 5.8,
+      "yaw": 0.2,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.26,
+        "halfD": 0.26,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.62,
+        "sizeY": 1.28,
+        "sizeZ": 0.62,
+        "offsetX": 0,
+        "offsetY": 0.64,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "cab_lab_1",
+      "kind": "interactable",
+      "type": "cabinet",
+      "label": "Высокий предметный шкаф",
+      "sublabel": "Обыскать шкафчик",
+      "x": 85.2,
+      "y": 0,
+      "z": 12.5,
+      "yaw": 1.571,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "isOpen": false,
+        "lootType": "black_potion",
+        "cabinetStyle": "tall"
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.54,
+        "halfD": 0.34,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 1.08,
+        "sizeY": 2.1,
+        "sizeZ": 0.94,
+        "offsetX": 0,
+        "offsetY": 1.05,
+        "offsetZ": 0.14
+      },
+      "anchors": {
+        "hingeOffset": {
+          "x": -0.46,
+          "y": 1.025,
+          "z": 0.25
+        }
+      }
+    },
+    {
+      "id": "decor_lab_iv",
+      "kind": "furniture",
+      "type": "decor",
+      "label": "Стойка капельницы",
+      "x": 96.2,
+      "y": 0,
+      "z": 14.2,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "decorStyle": "iv_stand"
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.28,
+        "halfD": 0.28,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.66,
+        "sizeY": 1.95,
+        "sizeZ": 0.66,
+        "offsetX": 0,
+        "offsetY": 0.98,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "decor_lab_ecg",
+      "kind": "furniture",
+      "type": "decor",
+      "label": "Монитор ЭКГ",
+      "x": 96.5,
+      "y": 0,
+      "z": 5.2,
+      "yaw": -0.7,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "decorStyle": "ecg_monitor"
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.34,
+        "halfD": 0.32,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.76,
+        "sizeY": 1.55,
+        "sizeZ": 0.76,
+        "offsetX": 0,
+        "offsetY": 0.78,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "locker_lab",
+      "kind": "interactable",
+      "type": "locker",
+      "label": "Железный шкаф",
+      "x": 97.5,
+      "y": 0,
+      "z": 16.5,
+      "yaw": 3.142,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.56,
+        "halfD": 0.48,
+        "offsetX": 0,
+        "offsetZ": 0,
+        "exemptWhenHiding": true
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 1.28,
+        "sizeY": 2.25,
+        "sizeZ": 1.28,
+        "offsetX": 0,
+        "offsetY": 1.075,
+        "offsetZ": 0.14
+      },
+      "anchors": {
+        "hingeOffset": {
+          "x": -0.47,
+          "y": 1.075,
+          "z": 0.4
+        },
+        "enterFrontPoint": {
+          "x": 97.5,
+          "y": 0,
+          "z": 15.58
+        },
+        "enterInsidePoint": {
+          "x": 97.5,
+          "y": 1.6,
+          "z": 16.58
+        },
+        "exitPoint": {
+          "x": 97.5,
+          "y": 0,
+          "z": 15.35
+        },
+        "doctorOpenPoint": {
+          "x": 97.5,
+          "y": 0,
+          "z": 15.32
+        }
+      }
+    },
+    {
+      "id": "morgue_glass_case",
+      "kind": "interactable",
+      "type": "morgue_glass",
+      "label": "Стеклянная витрина Морга",
+      "sublabel": "Внутри Ключ от сейфа — разбейте Разбитым топором",
+      "x": 5.2,
+      "y": 0,
+      "z": 34.5,
+      "yaw": 1.571,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "isOpen": false
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.52,
+        "halfD": 0.42,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 1.05,
+        "sizeY": 1.85,
+        "sizeZ": 0.85,
+        "offsetX": 0,
+        "offsetY": 1.1,
+        "offsetZ": 0
+      },
+      "anchors": {
+        "smashPoint": {
+          "x": 6.05,
+          "y": 0,
+          "z": 34.5
+        },
+        "keyInsidePoint": {
+          "x": 5.2,
+          "y": 1.24,
+          "z": 34.5
+        }
+      }
+    },
+    {
+      "id": "item_crowbar",
+      "kind": "interactable",
+      "type": "crowbar",
+      "label": "Лом (Монтировка)",
+      "sublabel": "Срывает доски с Главной двери",
+      "x": 18.5,
+      "y": 0,
+      "z": 32.5,
+      "yaw": -0.5,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.38,
+        "halfD": 0.38,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.85,
+        "sizeY": 1.25,
+        "sizeZ": 0.85,
+        "offsetX": 0,
+        "offsetY": 0.69,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "bed_morgue_gurney",
+      "kind": "furniture",
+      "type": "bed",
+      "label": "Больничная каталка",
+      "x": 13.5,
+      "y": 0,
+      "z": 34.5,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "bedStyle": "gurney"
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 1.04,
+        "halfD": 0.44,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 2.08,
+        "sizeY": 1.15,
+        "sizeZ": 0.9,
+        "offsetX": 0,
+        "offsetY": 0.58,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "cab_morgue_1",
+      "kind": "interactable",
+      "type": "cabinet",
+      "label": "Выдвижная тумбочка",
+      "sublabel": "Обыскать шкафчик",
+      "x": 4.5,
+      "y": 0,
+      "z": 37.8,
+      "yaw": 3.142,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "isOpen": false,
+        "lootType": "battery",
+        "cabinetStyle": "drawer"
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.42,
+        "halfD": 0.34,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.84,
+        "sizeY": 1.3,
+        "sizeZ": 0.92,
+        "offsetX": 0,
+        "offsetY": 0.65,
+        "offsetZ": 0.14
+      },
+      "anchors": {
+        "hingeOffset": {
+          "x": -0.35,
+          "y": 0.46,
+          "z": 0.27
+        }
+      }
+    },
+    {
+      "id": "locker_morgue",
+      "kind": "interactable",
+      "type": "locker",
+      "label": "Железный шкаф",
+      "x": 19.8,
+      "y": 0,
+      "z": 37.5,
+      "yaw": -1.571,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.56,
+        "halfD": 0.48,
+        "offsetX": 0,
+        "offsetZ": 0,
+        "exemptWhenHiding": true
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 1.28,
+        "sizeY": 2.25,
+        "sizeZ": 1.28,
+        "offsetX": 0,
+        "offsetY": 1.075,
+        "offsetZ": 0.14
+      },
+      "anchors": {
+        "hingeOffset": {
+          "x": -0.47,
+          "y": 1.075,
+          "z": 0.4
+        },
+        "enterFrontPoint": {
+          "x": 18.88,
+          "y": 0,
+          "z": 37.5
+        },
+        "enterInsidePoint": {
+          "x": 19.88,
+          "y": 1.6,
+          "z": 37.5
+        },
+        "exitPoint": {
+          "x": 18.65,
+          "y": 0,
+          "z": 37.5
+        },
+        "doctorOpenPoint": {
+          "x": 18.62,
+          "y": 0,
+          "z": 37.5
+        }
+      }
+    },
+    {
+      "id": "bed_treatment_1",
+      "kind": "furniture",
+      "type": "bed",
+      "label": "Железная койка",
+      "x": 26.8,
+      "y": 0,
+      "z": 34.5,
+      "yaw": 1.571,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "bedStyle": "iron"
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.98,
+        "halfD": 0.52,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 1.96,
+        "sizeY": 1.35,
+        "sizeZ": 1.04,
+        "offsetX": 0,
+        "offsetY": 0.68,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "cab_treatment_med",
+      "kind": "interactable",
+      "type": "cabinet",
+      "label": "Настенная аптечка",
+      "sublabel": "Обыскать шкафчик",
+      "x": 35.6,
+      "y": 1.35,
+      "z": 34.5,
+      "yaw": -1.571,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "isOpen": false,
+        "lootType": "blue_potion",
+        "cabinetStyle": "wall_med"
+      },
+      "collider": {
+        "enabled": false,
+        "autoSync": true,
+        "halfW": 0.36,
+        "halfD": 0.18,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.78,
+        "sizeY": 0.95,
+        "sizeZ": 0.72,
+        "offsetX": 0,
+        "offsetY": 0.42,
+        "offsetZ": 0.16
+      },
+      "anchors": {
+        "hingeOffset": {
+          "x": -0.29,
+          "y": 0.41,
+          "z": 0.11
+        }
+      }
+    },
+    {
+      "id": "item_bat_treatment",
+      "kind": "interactable",
+      "type": "battery",
+      "label": "Батарея 9V",
+      "x": 25.5,
+      "y": 0,
+      "z": 37.5,
+      "yaw": 0.4,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": false,
+        "autoSync": true,
+        "halfW": 0.32,
+        "halfD": 0.32,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.68,
+        "sizeY": 1.15,
+        "sizeZ": 0.68,
+        "offsetX": 0,
+        "offsetY": 0.63,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "decor_treatment_cart",
+      "kind": "furniture",
+      "type": "decor",
+      "label": "Мед. тележка",
+      "x": 34.2,
+      "y": 0,
+      "z": 31.8,
+      "yaw": -0.5,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "decorStyle": "med_cart"
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.46,
+        "halfD": 0.32,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.96,
+        "sizeY": 1.05,
+        "sizeZ": 0.72,
+        "offsetX": 0,
+        "offsetY": 0.52,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "note_treatment",
+      "kind": "interactable",
+      "type": "note",
+      "label": "Записка",
+      "x": 25.8,
+      "y": 0,
+      "z": 31.5,
+      "yaw": 0.5,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "noteTitle": "Протокол по зельям",
+        "noteAuthor": "Зав. лабораторией",
+        "noteBody": "Остерегайтесь пить Синее или Чёрное зелье поодиночке — они вызывают спазм и рябь. Но если выпить оба в течение 7 секунд, проявится скрытый эффект!"
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.4,
+        "halfD": 0.3,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.8,
+        "sizeY": 1.1,
+        "sizeZ": 0.65,
+        "offsetX": 0,
+        "offsetY": 0.56,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "vent_surgery_util",
+      "kind": "interactable",
+      "type": "vent_grate",
+      "label": "Вентиляционный лаз",
+      "sublabel": "Открутите решётку Отвёрткой и пролезьте в присяде [C]",
+      "x": 64.5,
+      "y": 0,
+      "z": 34.5,
+      "yaw": 1.571,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "isOpen": false
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.74,
+        "halfD": 0.26,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 1.48,
+        "sizeY": 1.35,
+        "sizeZ": 0.9,
+        "offsetX": 0,
+        "offsetY": 0.68,
+        "offsetZ": 0
+      },
+      "anchors": {
+        "hingeOffset": {
+          "x": -0.62,
+          "y": 0.55,
+          "z": 0
+        },
+        "hingeWorld": {
+          "x": 64.5,
+          "y": 0.55,
+          "z": 35.12
+        }
+      }
+    },
+    {
+      "id": "item_hammer",
+      "kind": "interactable",
+      "type": "hammer",
+      "label": "Слесарный молоток",
+      "sublabel": "Разбивает заколоченные ящики с припасами",
+      "x": 50.2,
+      "y": 0,
+      "z": 32,
+      "yaw": 0.4,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.36,
+        "halfD": 0.36,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.84,
+        "sizeY": 1.25,
+        "sizeZ": 0.84,
+        "offsetX": 0,
+        "offsetY": 0.68,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "bed_surgery",
+      "kind": "furniture",
+      "type": "bed",
+      "label": "Больничная каталка",
+      "x": 54,
+      "y": 0,
+      "z": 34.5,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "bedStyle": "gurney"
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 1.04,
+        "halfD": 0.44,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 2.08,
+        "sizeY": 1.15,
+        "sizeZ": 0.9,
+        "offsetX": 0,
+        "offsetY": 0.58,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "decor_surgery_ecg",
+      "kind": "furniture",
+      "type": "decor",
+      "label": "Монитор ЭКГ",
+      "x": 51.5,
+      "y": 0,
+      "z": 37.5,
+      "yaw": 2.4,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "decorStyle": "ecg_monitor"
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.34,
+        "halfD": 0.32,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.76,
+        "sizeY": 1.55,
+        "sizeZ": 0.76,
+        "offsetX": 0,
+        "offsetY": 0.78,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "decor_surgery_iv",
+      "kind": "furniture",
+      "type": "decor",
+      "label": "Стойка капельницы",
+      "x": 57.5,
+      "y": 0,
+      "z": 32,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "decorStyle": "iv_stand"
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.28,
+        "halfD": 0.28,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.66,
+        "sizeY": 1.95,
+        "sizeZ": 0.66,
+        "offsetX": 0,
+        "offsetY": 0.98,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "eye_surgery",
+      "kind": "interactable",
+      "type": "eye",
+      "label": "Препарат «Глаз»",
+      "x": 48.3,
+      "y": 1.55,
+      "z": 37.5,
+      "yaw": 1.571,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": false,
+        "autoSync": true,
+        "halfW": 0.25,
+        "halfD": 0.2,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.75,
+        "sizeY": 0.75,
+        "sizeZ": 0.55,
+        "offsetX": 0,
+        "offsetY": 0,
+        "offsetZ": 0.15
+      },
+      "anchors": {}
+    },
+    {
+      "id": "item_bolt_cutters",
+      "kind": "interactable",
+      "type": "bolt_cutters",
+      "label": "Тяжёлый болторез",
+      "sublabel": "Перекусывает цепи на стальных решётках",
+      "x": 68,
+      "y": 0,
+      "z": 31.8,
+      "yaw": -0.3,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.38,
+        "halfD": 0.38,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.88,
+        "sizeY": 1.32,
+        "sizeZ": 0.88,
+        "offsetX": 0,
+        "offsetY": 0.7,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "cab_util_diesel",
+      "kind": "interactable",
+      "type": "cabinet",
+      "label": "Двустворчатый шкаф",
+      "sublabel": "Обыскать шкафчик",
+      "x": 73.8,
+      "y": 0,
+      "z": 37.2,
+      "yaw": -1.571,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "isOpen": false,
+        "lootType": "diesel",
+        "cabinetStyle": "double_door"
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.66,
+        "halfD": 0.34,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 1.32,
+        "sizeY": 1.96,
+        "sizeZ": 0.98,
+        "offsetX": 0,
+        "offsetY": 0.98,
+        "offsetZ": 0.16
+      },
+      "anchors": {
+        "hingeOffset": {
+          "x": -0.55,
+          "y": 0.95,
+          "z": 0.27
+        }
+      }
+    },
+    {
+      "id": "crate_util_nailed",
+      "kind": "interactable",
+      "type": "nailed_crate",
+      "label": "Заколоченный ящик",
+      "sublabel": "Разбейте доски Молотком",
+      "x": 68.5,
+      "y": 0,
+      "z": 37.2,
+      "yaw": 0.3,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "isOpen": false,
+        "lootType": "battery"
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.52,
+        "halfD": 0.52,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 1.08,
+        "sizeY": 1.15,
+        "sizeZ": 1.08,
+        "offsetX": 0,
+        "offsetY": 0.56,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "locker_util",
+      "kind": "interactable",
+      "type": "locker",
+      "label": "Железный шкаф",
+      "x": 73.8,
+      "y": 0,
+      "z": 32.5,
+      "yaw": -1.571,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.56,
+        "halfD": 0.48,
+        "offsetX": 0,
+        "offsetZ": 0,
+        "exemptWhenHiding": true
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 1.28,
+        "sizeY": 2.25,
+        "sizeZ": 1.28,
+        "offsetX": 0,
+        "offsetY": 1.075,
+        "offsetZ": 0.14
+      },
+      "anchors": {
+        "hingeOffset": {
+          "x": -0.47,
+          "y": 1.075,
+          "z": 0.4
+        },
+        "enterFrontPoint": {
+          "x": 72.88,
+          "y": 0,
+          "z": 32.5
+        },
+        "enterInsidePoint": {
+          "x": 73.88,
+          "y": 1.6,
+          "z": 32.5
+        },
+        "exitPoint": {
+          "x": 72.65,
+          "y": 0,
+          "z": 32.5
+        },
+        "doctorOpenPoint": {
+          "x": 72.62,
+          "y": 0,
+          "z": 32.5
+        }
+      }
+    },
+    {
+      "id": "barrier_padded_ward",
+      "kind": "interactable",
+      "type": "chained_barrier",
+      "label": "Решётка на цепях",
+      "sublabel": "Перекусите цепи Болторезом",
+      "x": 85.5,
+      "y": 0,
+      "z": 34.5,
+      "yaw": 1.571,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "isOpen": false,
+        "isLocked": true
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 1.48,
+        "halfD": 0.24,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 2.6,
+        "sizeY": 2.6,
+        "sizeZ": 0.85,
+        "offsetX": 0,
+        "offsetY": 1.3,
+        "offsetZ": 0
+      },
+      "anchors": {
+        "hingeOffset": {
+          "x": -1.32,
+          "y": 1.25,
+          "z": 0
+        },
+        "hingeWorld": {
+          "x": 85.5,
+          "y": 1.25,
+          "z": 35.82
+        }
+      }
+    },
+    {
+      "id": "bed_padded_1",
+      "kind": "furniture",
+      "type": "bed",
+      "label": "Койка с ремнями",
+      "x": 96.2,
+      "y": 0,
+      "z": 34.5,
+      "yaw": 1.571,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "bedStyle": "restraint"
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 1,
+        "halfD": 0.56,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 2,
+        "sizeY": 1.25,
+        "sizeZ": 1.12,
+        "offsetX": 0,
+        "offsetY": 0.62,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "crate_padded_nailed",
+      "kind": "interactable",
+      "type": "nailed_crate",
+      "label": "Заколоченный ящик",
+      "sublabel": "Разбейте доски Молотком",
+      "x": 90,
+      "y": 0,
+      "z": 37.5,
+      "yaw": -0.4,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "isOpen": false,
+        "lootType": "blue_potion"
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.52,
+        "halfD": 0.52,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 1.08,
+        "sizeY": 1.15,
+        "sizeZ": 1.08,
+        "offsetX": 0,
+        "offsetY": 0.56,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "eye_padded",
+      "kind": "interactable",
+      "type": "eye",
+      "label": "Препарат «Глаз»",
+      "x": 98.7,
+      "y": 1.55,
+      "z": 31.8,
+      "yaw": -1.571,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": false,
+        "autoSync": true,
+        "halfW": 0.25,
+        "halfD": 0.2,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.75,
+        "sizeY": 0.75,
+        "sizeZ": 0.55,
+        "offsetX": 0,
+        "offsetY": 0,
+        "offsetZ": 0.15
+      },
+      "anchors": {}
+    },
+    {
+      "id": "potion_black_padded",
+      "kind": "interactable",
+      "type": "black_potion",
+      "label": "Чёрное зелье (колба)",
+      "sublabel": "Выпить сразу · С Синим за 7с: Невидимость + Ночное зрение (одно — головокружение)",
+      "x": 89.5,
+      "y": 0,
+      "z": 31.5,
+      "yaw": 0.5,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.26,
+        "halfD": 0.26,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.62,
+        "sizeY": 1.28,
+        "sizeZ": 0.62,
+        "offsetX": 0,
+        "offsetY": 0.64,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "note_padded",
+      "kind": "interactable",
+      "type": "note",
+      "label": "Записка",
+      "x": 94.5,
+      "y": 0,
+      "z": 31.5,
+      "yaw": 0.3,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "noteTitle": "Нацарапано на стене буйной палаты",
+        "noteAuthor": "Бывший пациент",
+        "noteBody": "Я почти сорвал цепи... но Морозов услышал звон молотка. Если пойдёшь в Котельную подвала — захвати Болторез и Молоток, там запасные колбы!"
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.4,
+        "halfD": 0.3,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.8,
+        "sizeY": 1.1,
+        "sizeZ": 0.65,
+        "offsetX": 0,
+        "offsetY": 0.56,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "table_reception",
+      "kind": "furniture",
+      "type": "table",
+      "label": "Металлический стол",
+      "x": 12,
+      "y": 0,
+      "z": 44.5,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.72,
+        "halfD": 0.45,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 1.44,
+        "sizeY": 0.85,
+        "sizeZ": 0.9,
+        "offsetX": 0,
+        "offsetY": 0.425,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "decor_reception_ficus",
+      "kind": "furniture",
+      "type": "decor",
+      "label": "Фикус в горшке",
+      "x": 4.5,
+      "y": 0,
+      "z": 43.5,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "decorStyle": "potted_ficus"
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.28,
+        "halfD": 0.28,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.68,
+        "sizeY": 1.45,
+        "sizeZ": 0.68,
+        "offsetX": 0,
+        "offsetY": 0.72,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "decor_reception_cactus",
+      "kind": "furniture",
+      "type": "decor",
+      "label": "Кактус в кашпо",
+      "x": 30.5,
+      "y": 0,
+      "z": 43.2,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "decorStyle": "potted_cactus"
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.24,
+        "halfD": 0.24,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.58,
+        "sizeY": 1.05,
+        "sizeZ": 0.58,
+        "offsetX": 0,
+        "offsetY": 0.52,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "cab_reception_1",
+      "kind": "interactable",
+      "type": "cabinet",
+      "label": "Деревянный комод",
+      "sublabel": "Обыскать шкафчик",
+      "x": 24.5,
+      "y": 0,
+      "z": 42.6,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "isOpen": false,
+        "lootType": "blue_potion",
+        "cabinetStyle": "chest_drawer"
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.54,
+        "halfD": 0.35,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 1.08,
+        "sizeY": 1.32,
+        "sizeZ": 0.96,
+        "offsetX": 0,
+        "offsetY": 0.66,
+        "offsetZ": 0.16
+      },
+      "anchors": {
+        "hingeOffset": {
+          "x": -0.35,
+          "y": 0.46,
+          "z": 0.27
+        }
+      }
+    },
+    {
+      "id": "locker_reception",
+      "kind": "interactable",
+      "type": "locker",
+      "label": "Железный шкаф",
+      "x": 4.2,
+      "y": 0,
+      "z": 46.8,
+      "yaw": 1.571,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.56,
+        "halfD": 0.48,
+        "offsetX": 0,
+        "offsetZ": 0,
+        "exemptWhenHiding": true
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 1.28,
+        "sizeY": 2.25,
+        "sizeZ": 1.28,
+        "offsetX": 0,
+        "offsetY": 1.075,
+        "offsetZ": 0.14
+      },
+      "anchors": {
+        "hingeOffset": {
+          "x": -0.47,
+          "y": 1.075,
+          "z": 0.4
+        },
+        "enterFrontPoint": {
+          "x": 5.12,
+          "y": 0,
+          "z": 46.8
+        },
+        "enterInsidePoint": {
+          "x": 4.12,
+          "y": 1.6,
+          "z": 46.8
+        },
+        "exitPoint": {
+          "x": 5.35,
+          "y": 0,
+          "z": 46.8
+        },
+        "doctorOpenPoint": {
+          "x": 5.38,
+          "y": 0,
+          "z": 46.8
+        }
+      }
+    },
+    {
+      "id": "creak_reception",
+      "kind": "interactable",
+      "type": "creaking_floor",
+      "label": "Скрипучий пол",
+      "sublabel": "Осторожно — старые половицы трещат под ногами!",
+      "x": 18,
+      "y": 0,
+      "z": 46,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "isTriggeredByPlayer": true,
+        "creakNoiseLevel": 95,
+        "creakCooldown": 3.5
+      },
+      "collider": {
+        "enabled": false,
+        "autoSync": false,
+        "halfW": 0.9,
+        "halfD": 0.9,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 1.8,
+        "sizeY": 0.25,
+        "sizeZ": 1.8,
+        "offsetX": 0,
+        "offsetY": 0.1,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "locker_hall",
+      "kind": "interactable",
+      "type": "locker",
+      "label": "Железный шкаф",
+      "x": 37.5,
+      "y": 0,
+      "z": 46.8,
+      "yaw": 1.571,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.56,
+        "halfD": 0.48,
+        "offsetX": 0,
+        "offsetZ": 0,
+        "exemptWhenHiding": true
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 1.28,
+        "sizeY": 2.25,
+        "sizeZ": 1.28,
+        "offsetX": 0,
+        "offsetY": 1.075,
+        "offsetZ": 0.14
+      },
+      "anchors": {
+        "hingeOffset": {
+          "x": -0.47,
+          "y": 1.075,
+          "z": 0.4
+        },
+        "enterFrontPoint": {
+          "x": 38.42,
+          "y": 0,
+          "z": 46.8
+        },
+        "enterInsidePoint": {
+          "x": 37.42,
+          "y": 1.6,
+          "z": 46.8
+        },
+        "exitPoint": {
+          "x": 38.65,
+          "y": 0,
+          "z": 46.8
+        },
+        "doctorOpenPoint": {
+          "x": 38.68,
+          "y": 0,
+          "z": 46.8
+        }
+      }
+    },
+    {
+      "id": "cab_hall_1",
+      "kind": "interactable",
+      "type": "cabinet",
+      "label": "Тумба-стойка",
+      "sublabel": "Обыскать шкафчик",
+      "x": 62.5,
+      "y": 0,
+      "z": 43,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "isOpen": false,
+        "lootType": "black_potion",
+        "cabinetStyle": "pedestal"
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.32,
+        "halfD": 0.32,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.76,
+        "sizeY": 1.24,
+        "sizeZ": 0.84,
+        "offsetX": 0,
+        "offsetY": 0.62,
+        "offsetZ": 0.14
+      },
+      "anchors": {
+        "hingeOffset": {
+          "x": -0.23,
+          "y": 0.75,
+          "z": 0.24
+        }
+      }
+    },
+    {
+      "id": "eye_hall",
+      "kind": "interactable",
+      "type": "eye",
+      "label": "Препарат «Глаз»",
+      "x": 42,
+      "y": 1.55,
+      "z": 47.7,
+      "yaw": 3.142,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": false,
+        "autoSync": true,
+        "halfW": 0.25,
+        "halfD": 0.2,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.75,
+        "sizeY": 0.75,
+        "sizeZ": 0.55,
+        "offsetX": 0,
+        "offsetY": 0,
+        "offsetZ": 0.15
+      },
+      "anchors": {}
+    },
+    {
+      "id": "creak_hall_exit",
+      "kind": "interactable",
+      "type": "creaking_floor",
+      "label": "Скрипучий пол",
+      "sublabel": "Осторожно — старые половицы трещат под ногами!",
+      "x": 49.5,
+      "y": 0,
+      "z": 45,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "isTriggeredByPlayer": true,
+        "creakNoiseLevel": 95,
+        "creakCooldown": 3.5
+      },
+      "collider": {
+        "enabled": false,
+        "autoSync": false,
+        "halfW": 0.9,
+        "halfD": 0.9,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 1.8,
+        "sizeY": 0.25,
+        "sizeZ": 1.8,
+        "offsetX": 0,
+        "offsetY": 0.1,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "locker_pre_basement",
+      "kind": "interactable",
+      "type": "locker",
+      "label": "Железный шкаф",
+      "x": 70.5,
+      "y": 0,
+      "z": 43.2,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.56,
+        "halfD": 0.48,
+        "offsetX": 0,
+        "offsetZ": 0,
+        "exemptWhenHiding": true
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 1.28,
+        "sizeY": 2.25,
+        "sizeZ": 1.28,
+        "offsetX": 0,
+        "offsetY": 1.075,
+        "offsetZ": 0.14
+      },
+      "anchors": {
+        "hingeOffset": {
+          "x": -0.47,
+          "y": 1.075,
+          "z": 0.4
+        },
+        "enterFrontPoint": {
+          "x": 70.5,
+          "y": 0,
+          "z": 44.12
+        },
+        "enterInsidePoint": {
+          "x": 70.5,
+          "y": 1.6,
+          "z": 43.12
+        },
+        "exitPoint": {
+          "x": 70.5,
+          "y": 0,
+          "z": 44.35
+        },
+        "doctorOpenPoint": {
+          "x": 70.5,
+          "y": 0,
+          "z": 44.38
+        }
+      }
+    },
+    {
+      "id": "item_bat_pre_basement",
+      "kind": "interactable",
+      "type": "battery",
+      "label": "Батарея 9V",
+      "x": 85.2,
+      "y": 0,
+      "z": 43.5,
+      "yaw": -0.6,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": false,
+        "autoSync": true,
+        "halfW": 0.32,
+        "halfD": 0.32,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.68,
+        "sizeY": 1.15,
+        "sizeZ": 0.68,
+        "offsetX": 0,
+        "offsetY": 0.63,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "gen_btn_power",
+      "kind": "interactable",
+      "type": "generator_power",
+      "label": "Генератор · Кнопка А (380В)",
+      "sublabel": "Обесточить Главную дверь (нужен дизель и АКБ)",
+      "x": 73.5,
+      "y": -3.4,
+      "z": 75.5,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 1.32,
+        "halfD": 0.72,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.85,
+        "sizeY": 1.5,
+        "sizeZ": 0.9,
+        "offsetX": -0.52,
+        "offsetY": 0.9,
+        "offsetZ": -0.35
+      },
+      "anchors": {
+        "buttonPowerPoint": {
+          "x": 72.98,
+          "y": -2.5,
+          "z": 75.15
+        },
+        "buttonLightsPoint": {
+          "x": 74.02,
+          "y": -2.5,
+          "z": 75.15
+        }
+      }
+    },
+    {
+      "id": "gen_btn_lights",
+      "kind": "interactable",
+      "type": "generator_lights",
+      "label": "Генератор · Кнопка Б (Свет)",
+      "sublabel": "Вырубить свет во всём здании (~60с тьмы)",
+      "x": 74.02,
+      "y": -2.5,
+      "z": 75.15,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": false,
+        "autoSync": false,
+        "halfW": 0.4,
+        "halfD": 0.4,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.85,
+        "sizeY": 1.5,
+        "sizeZ": 0.9,
+        "offsetX": 0.52,
+        "offsetY": 0.9,
+        "offsetZ": -0.35
+      },
+      "anchors": {}
+    },
+    {
+      "id": "basement_safe",
+      "kind": "interactable",
+      "type": "safe_box",
+      "label": "Стальной сейф",
+      "sublabel": "Нужен Ключ от сейфа (из витрины Морга)",
+      "x": 66.2,
+      "y": -3.4,
+      "z": 76.2,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "isOpen": false
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.58,
+        "halfD": 0.55,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 1.1,
+        "sizeY": 1.35,
+        "sizeZ": 1,
+        "offsetX": 0,
+        "offsetY": 0.62,
+        "offsetZ": -0.1
+      },
+      "anchors": {
+        "hingeOffset": {
+          "x": -0.41,
+          "y": 0.59,
+          "z": -0.4
+        },
+        "hingeWorld": {
+          "x": 65.79,
+          "y": -2.81,
+          "z": 75.8
+        },
+        "keyInsidePoint": {
+          "x": 66.2,
+          "y": -2.95,
+          "z": 76.2
+        }
+      }
+    },
+    {
+      "id": "locker_basement",
+      "kind": "interactable",
+      "type": "locker",
+      "label": "Железный шкаф",
+      "x": 85.5,
+      "y": -3.4,
+      "z": 65,
+      "yaw": -1.571,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.56,
+        "halfD": 0.48,
+        "offsetX": 0,
+        "offsetZ": 0,
+        "exemptWhenHiding": true
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 1.28,
+        "sizeY": 2.25,
+        "sizeZ": 1.28,
+        "offsetX": 0,
+        "offsetY": 1.075,
+        "offsetZ": 0.14
+      },
+      "anchors": {
+        "hingeOffset": {
+          "x": -0.47,
+          "y": 1.075,
+          "z": 0.4
+        },
+        "enterFrontPoint": {
+          "x": 84.58,
+          "y": -3.4,
+          "z": 65
+        },
+        "enterInsidePoint": {
+          "x": 85.58,
+          "y": -1.8,
+          "z": 65
+        },
+        "exitPoint": {
+          "x": 84.35,
+          "y": -3.4,
+          "z": 65
+        },
+        "doctorOpenPoint": {
+          "x": 84.32,
+          "y": -3.4,
+          "z": 65
+        }
+      }
+    },
+    {
+      "id": "cab_basement_1",
+      "kind": "interactable",
+      "type": "cabinet",
+      "label": "Деревянный шкафчик",
+      "sublabel": "Обыскать шкафчик",
+      "x": 64.5,
+      "y": -3.4,
+      "z": 62.5,
+      "yaw": 1.571,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "isOpen": false,
+        "lootType": "battery",
+        "cabinetStyle": "hinged"
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.44,
+        "halfD": 0.34,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.84,
+        "sizeY": 1.5,
+        "sizeZ": 0.92,
+        "offsetX": 0,
+        "offsetY": 0.75,
+        "offsetZ": 0.14
+      },
+      "anchors": {
+        "hingeOffset": {
+          "x": -0.35,
+          "y": 0.46,
+          "z": 0.27
+        }
+      }
+    },
+    {
+      "id": "potion_black_basement",
+      "kind": "interactable",
+      "type": "black_potion",
+      "label": "Чёрное зелье (колба)",
+      "sublabel": "Выпить сразу · С Синим за 7с: Невидимость + Ночное зрение (одно — головокружение)",
+      "x": 84.5,
+      "y": -3.4,
+      "z": 75.5,
+      "yaw": -0.6,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.26,
+        "halfD": 0.26,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.62,
+        "sizeY": 1.28,
+        "sizeZ": 0.62,
+        "offsetX": 0,
+        "offsetY": 0.64,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "barrier_boiler_room",
+      "kind": "interactable",
+      "type": "chained_barrier",
+      "label": "Решётка на цепях",
+      "sublabel": "Перекусите цепи Болторезом",
+      "x": 61.5,
+      "y": -3.4,
+      "z": 67.5,
+      "yaw": 1.571,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "isOpen": false,
+        "isLocked": true
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 1.48,
+        "halfD": 0.24,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 2.6,
+        "sizeY": 2.6,
+        "sizeZ": 0.85,
+        "offsetX": 0,
+        "offsetY": 1.3,
+        "offsetZ": 0
+      },
+      "anchors": {
+        "hingeOffset": {
+          "x": -1.32,
+          "y": 1.25,
+          "z": 0
+        },
+        "hingeWorld": {
+          "x": 61.5,
+          "y": -2.15,
+          "z": 68.82
+        }
+      }
+    },
+    {
+      "id": "crate_boiler_nailed",
+      "kind": "interactable",
+      "type": "nailed_crate",
+      "label": "Заколоченный ящик",
+      "sublabel": "Разбейте доски Молотком",
+      "x": 45,
+      "y": -3.4,
+      "z": 75,
+      "yaw": 0.4,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "isOpen": false,
+        "lootType": "black_potion"
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.52,
+        "halfD": 0.52,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 1.08,
+        "sizeY": 1.15,
+        "sizeZ": 1.08,
+        "offsetX": 0,
+        "offsetY": 0.56,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "eye_boiler",
+      "kind": "interactable",
+      "type": "eye",
+      "label": "Препарат «Глаз»",
+      "x": 42.3,
+      "y": -1.85,
+      "z": 64.5,
+      "yaw": 1.571,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": false,
+        "autoSync": true,
+        "halfW": 0.25,
+        "halfD": 0.2,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.75,
+        "sizeY": 0.75,
+        "sizeZ": 0.55,
+        "offsetX": 0,
+        "offsetY": 0,
+        "offsetZ": 0.15
+      },
+      "anchors": {}
+    },
+    {
+      "id": "item_bat_boiler",
+      "kind": "interactable",
+      "type": "battery",
+      "label": "Батарея 9V",
+      "x": 56.5,
+      "y": -3.4,
+      "z": 63,
+      "yaw": -0.4,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "collider": {
+        "enabled": false,
+        "autoSync": true,
+        "halfW": 0.32,
+        "halfD": 0.32,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.68,
+        "sizeY": 1.15,
+        "sizeZ": 0.68,
+        "offsetX": 0,
+        "offsetY": 0.63,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "cab_boiler_1",
+      "kind": "interactable",
+      "type": "cabinet",
+      "label": "Высокий предметный шкаф",
+      "sublabel": "Обыскать шкафчик",
+      "x": 57.5,
+      "y": -3.4,
+      "z": 75.5,
+      "yaw": -1.571,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "isOpen": false,
+        "lootType": "blue_potion",
+        "cabinetStyle": "tall"
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.54,
+        "halfD": 0.34,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 1.08,
+        "sizeY": 2.1,
+        "sizeZ": 0.94,
+        "offsetX": 0,
+        "offsetY": 1.05,
+        "offsetZ": 0.14
+      },
+      "anchors": {
+        "hingeOffset": {
+          "x": -0.46,
+          "y": 1.025,
+          "z": 0.25
+        }
+      }
+    },
+    {
+      "id": "note_boiler",
+      "kind": "interactable",
+      "type": "note",
+      "label": "Записка",
+      "x": 48,
+      "y": -3.4,
+      "z": 63.5,
+      "yaw": 0.2,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "noteTitle": "Журнал кочегара",
+        "noteAuthor": "Смена Б",
+        "noteBody": "Котёл №2 заглох. Если отключить свет в генераторной Кнопкой Б — Доктор Морозов сам побежит вниз чинить автомат, дав вам целую минуту форы на первом этаже!"
+      },
+      "collider": {
+        "enabled": true,
+        "autoSync": true,
+        "halfW": 0.4,
+        "halfD": 0.3,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 0.8,
+        "sizeY": 1.1,
+        "sizeZ": 0.65,
+        "offsetX": 0,
+        "offsetY": 0.56,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    },
+    {
+      "id": "creak_north_corr",
+      "kind": "interactable",
+      "type": "creaking_floor",
+      "label": "Скрипучий пол",
+      "sublabel": "Осторожно — старые половицы трещат под ногами!",
+      "x": 40.5,
+      "y": 0,
+      "z": 22.5,
+      "yaw": 0,
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "variant": {
+        "isTriggeredByPlayer": true,
+        "creakNoiseLevel": 95,
+        "creakCooldown": 3.5
+      },
+      "collider": {
+        "enabled": false,
+        "autoSync": false,
+        "halfW": 0.9,
+        "halfD": 0.9,
+        "offsetX": 0,
+        "offsetZ": 0
+      },
+      "trigger": {
+        "autoSync": true,
+        "sizeX": 1.8,
+        "sizeY": 0.25,
+        "sizeZ": 1.8,
+        "offsetX": 0,
+        "offsetY": 0.1,
+        "offsetZ": 0
+      },
+      "anchors": {}
+    }
+  ],
+  "subtractions": [],
+  "archBlocks": [],
+  "surfaceMaterials": {}
+}

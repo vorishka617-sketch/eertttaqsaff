@@ -1,0 +1,6 @@
+{
+  "summary":  "Updated implementation plan adding configurable FPS modes (60/90/120/144/160/180/240/Unlimited) and V-Sync support (WebView rAF pacing + desktop wgpu PresentMode) alongside the expanded hospital rooms, upfront culling, 4 quest tools, 4s bed wake-up, and animated golden brass padlocks.",
+  "updatedAt":  "2026-12-01T17:04:07.859157772Z",
+  "requestFeedback":  true,
+  "userFacing":  true
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Horror Sound: Mental Hospital",
+  "description": "Psychological survival horror in a darkened psychiatric ward featuring PixiJS baked mesh geometry, a custom WebGL horror shader mixer, procedural spatial audio, and Android touch controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
